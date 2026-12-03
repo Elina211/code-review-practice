@@ -1,6 +1,6 @@
 # Contributing Guide
 
-## Code Review 规范
+## Code Review
 
 ### SLA ответа
 - Ревьюер отвечает в течение 1 рабочего дня после открытия PR.
